@@ -8,8 +8,4 @@ A hands-on project demonstrating SQL database design, sample data generation, qu
 - Analysis: Sales by Category, Top Customers, Monthly Trends
 - Beautiful charts included
 
-## How to Run
-1. Install requirements:  
-   pip install pandas numpy matplotlib seaborn
-2. Open project1_sql_order_management.ipynb in Jupyter Notebook  
-3. Run cells in order—results and charts are generated automatically
+
